@@ -48,14 +48,24 @@ document.addEventListener('DOMContentLoaded', () => {
         const sliderTrack = document.getElementById('zhubeiSliderTrack');
         if (sliderTrack && activeData.zhubeiPhotos) {
             sliderTrack.innerHTML = '';
+            const zhubeiLightboxCtrl = initZhubeiLightbox(activeData.zhubeiPhotos);
             activeData.zhubeiPhotos.forEach((photoPath, idx) => {
                 const slide = document.createElement('div');
                 slide.className = 'slider-slide';
                 slide.innerHTML = `
-                    <div class="slider-slide-inner">
+                    <div class="slider-slide-inner" role="button" tabindex="0" aria-label="放大檢視看見竹北之美相片 ${idx + 1}">
                         <img src="${photoPath}" alt="看見竹北之美 輪播相片 ${idx + 1}" loading="lazy">
+                        <span class="slider-zoom-hint">放大看細節</span>
                     </div>
                 `;
+                const inner = slide.querySelector('.slider-slide-inner');
+                inner.addEventListener('click', () => zhubeiLightboxCtrl.open(idx));
+                inner.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        zhubeiLightboxCtrl.open(idx);
+                    }
+                });
                 sliderTrack.appendChild(slide);
             });
 
@@ -273,4 +283,154 @@ function initZhubeiSlider(totalItems) {
     });
 
     updateSlider();
+}
+
+function initZhubeiLightbox(photos) {
+    let modal = document.getElementById('zhubeiLightbox');
+    if (!modal) {
+        modal = document.createElement('div');
+        modal.id = 'zhubeiLightbox';
+        modal.className = 'zhubei-lightbox';
+        modal.setAttribute('role', 'dialog');
+        modal.setAttribute('aria-modal', 'true');
+        modal.setAttribute('aria-label', '看見竹北之美 相片放大檢視');
+        modal.innerHTML = `
+            <div class="zhubei-lb-topbar">
+                <div class="zhubei-lb-meta">
+                    <span class="zhubei-lb-title" id="zhubeiLbTitle"></span>
+                    <span class="zhubei-lb-counter" id="zhubeiLbCounter"></span>
+                </div>
+                <div class="zhubei-lb-actions">
+                    <button type="button" class="zhubei-lb-zoom-btn" id="zhubeiLbZoomBtn">放大細節</button>
+                    <button type="button" class="zhubei-lb-close" id="zhubeiLbClose" aria-label="關閉">&times;</button>
+                </div>
+            </div>
+            <div class="zhubei-lb-stage" id="zhubeiLbStage">
+                <button type="button" class="zhubei-lb-arrow prev" id="zhubeiLbPrev" aria-label="上一張">&#10094;</button>
+                <div class="zhubei-lb-img-wrap" id="zhubeiLbImgWrap">
+                    <img class="zhubei-lb-img" id="zhubeiLbImg" src="" alt="">
+                </div>
+                <button type="button" class="zhubei-lb-arrow next" id="zhubeiLbNext" aria-label="下一張">&#10095;</button>
+            </div>
+            <div class="zhubei-lb-hint">點擊圖片可放大看細節（移動滑鼠瀏覽局部），左右鍵切換作品、ESC 關閉</div>
+        `;
+        document.body.appendChild(modal);
+    }
+
+    const imgEl = document.getElementById('zhubeiLbImg');
+    const imgWrap = document.getElementById('zhubeiLbImgWrap');
+    const stageEl = document.getElementById('zhubeiLbStage');
+    const titleEl = document.getElementById('zhubeiLbTitle');
+    const counterEl = document.getElementById('zhubeiLbCounter');
+    const zoomBtn = document.getElementById('zhubeiLbZoomBtn');
+    const closeBtn = document.getElementById('zhubeiLbClose');
+    const prevBtn = document.getElementById('zhubeiLbPrev');
+    const nextBtn = document.getElementById('zhubeiLbNext');
+
+    let currentIdx = 0;
+    let isZoomed = false;
+
+    function formatTitle(photoPath, idx) {
+        if (!photoPath || photoPath.startsWith('data:')) {
+            return `看見竹北之美 #${idx + 1}`;
+        }
+        const filename = photoPath.split('/').pop() || '';
+        return filename.replace(/\.[^.]+$/, '') || `看見竹北之美 #${idx + 1}`;
+    }
+
+    function setZoom(zoomed, originX = 50, originY = 50) {
+        isZoomed = zoomed;
+        imgEl.style.transformOrigin = `${originX}% ${originY}%`;
+        imgEl.classList.toggle('zoomed', isZoomed);
+        zoomBtn.textContent = isZoomed ? '還原大小' : '放大細節';
+    }
+
+    function render() {
+        const src = photos[currentIdx];
+        setZoom(false);
+        imgEl.src = src;
+        const label = formatTitle(src, currentIdx);
+        imgEl.alt = `看見竹北之美 - ${label}`;
+        titleEl.textContent = label;
+        counterEl.textContent = `${currentIdx + 1} / ${photos.length}`;
+    }
+
+    function open(idx) {
+        if (!photos || photos.length === 0) return;
+        currentIdx = Math.max(0, Math.min(idx, photos.length - 1));
+        render();
+        modal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function close() {
+        modal.classList.remove('active');
+        setZoom(false);
+        document.body.style.overflow = '';
+    }
+
+    function step(delta) {
+        currentIdx = (currentIdx + delta + photos.length) % photos.length;
+        render();
+    }
+
+    imgEl.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (!isZoomed) {
+            const rect = imgEl.getBoundingClientRect();
+            const ox = Math.max(0, Math.min(100, ((e.clientX - rect.left) / rect.width) * 100));
+            const oy = Math.max(0, Math.min(100, ((e.clientY - rect.top) / rect.height) * 100));
+            setZoom(true, ox, oy);
+        } else {
+            setZoom(false);
+        }
+    });
+
+    imgWrap.addEventListener('mousemove', (e) => {
+        if (!isZoomed) return;
+        const rect = imgWrap.getBoundingClientRect();
+        const ox = Math.max(0, Math.min(100, ((e.clientX - rect.left) / rect.width) * 100));
+        const oy = Math.max(0, Math.min(100, ((e.clientY - rect.top) / rect.height) * 100));
+        imgEl.style.transformOrigin = `${ox}% ${oy}%`;
+    });
+
+    zoomBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        setZoom(!isZoomed);
+    });
+
+    closeBtn.addEventListener('click', close);
+    prevBtn.addEventListener('click', (e) => { e.stopPropagation(); step(-1); });
+    nextBtn.addEventListener('click', (e) => { e.stopPropagation(); step(1); });
+
+    modal.addEventListener('click', (e) => {
+        if (e.target === modal || e.target === stageEl) {
+            close();
+        }
+    });
+
+    let touchStartX = null;
+    stageEl.addEventListener('touchstart', (e) => {
+        if (e.touches.length === 1) touchStartX = e.touches[0].clientX;
+    }, { passive: true });
+    stageEl.addEventListener('touchend', (e) => {
+        if (touchStartX === null || isZoomed) {
+            touchStartX = null;
+            return;
+        }
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        touchStartX = null;
+        if (Math.abs(dx) > 45) {
+            step(dx > 0 ? -1 : 1);
+        }
+    }, { passive: true });
+
+    document.addEventListener('keydown', (e) => {
+        if (!modal.classList.contains('active')) return;
+        if (e.key === 'Escape') close();
+        else if (e.key === 'ArrowLeft') step(-1);
+        else if (e.key === 'ArrowRight') step(1);
+    });
+
+    return { open, close };
 }
