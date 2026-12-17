@@ -52,6 +52,7 @@ document.addEventListener('DOMContentLoaded', () => {
             activeData.zhubeiPhotos.forEach((photoPath, idx) => {
                 const slide = document.createElement('div');
                 slide.className = 'slider-slide';
+                slide.dataset.zhubeiIndex = String(idx);
                 slide.innerHTML = `
                     <div class="slider-slide-inner" role="button" tabindex="0" aria-label="放大檢視看見竹北之美相片 ${idx + 1}">
                         <img src="${photoPath}" alt="看見竹北之美 輪播相片 ${idx + 1}" loading="lazy">
@@ -59,7 +60,6 @@ document.addEventListener('DOMContentLoaded', () => {
                     </div>
                 `;
                 const inner = slide.querySelector('.slider-slide-inner');
-                inner.addEventListener('click', () => zhubeiLightboxCtrl.open(idx));
                 inner.addEventListener('keydown', (e) => {
                     if (e.key === 'Enter' || e.key === ' ') {
                         e.preventDefault();
@@ -68,6 +68,18 @@ document.addEventListener('DOMContentLoaded', () => {
                 });
                 sliderTrack.appendChild(slide);
             });
+
+            if (!sliderTrack.dataset.lbBound) {
+                sliderTrack.dataset.lbBound = '1';
+                sliderTrack.addEventListener('click', (e) => {
+                    const slide = e.target.closest('.slider-slide');
+                    if (!slide) return;
+                    const idx = Number(slide.dataset.zhubeiIndex);
+                    if (!Number.isNaN(idx)) {
+                        zhubeiLightboxCtrl.open(idx);
+                    }
+                });
+            }
 
             // Initialize Carousel Controls
             initZhubeiSlider(activeData.zhubeiPhotos.length);
@@ -342,6 +354,7 @@ function initZhubeiLightbox(photos) {
         isZoomed = zoomed;
         imgEl.style.transformOrigin = `${originX}% ${originY}%`;
         imgEl.classList.toggle('zoomed', isZoomed);
+        imgWrap.classList.toggle('is-zoomed', isZoomed);
         zoomBtn.textContent = isZoomed ? '還原大小' : '放大細節';
     }
 

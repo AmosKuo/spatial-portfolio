@@ -484,8 +484,8 @@ h1, h2, h3 {
 }
 
 .zhubei-lb-img-wrap {
-    max-width: 88vw;
-    max-height: 82vh;
+    max-width: 90vw;
+    max-height: 85vh;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -493,9 +493,16 @@ h1, h2, h3 {
     border-radius: 6px;
 }
 
+.zhubei-lb-img-wrap.is-zoomed {
+    width: 92vw;
+    height: 85vh;
+    max-width: 92vw;
+    max-height: 85vh;
+}
+
 .zhubei-lb-img {
-    max-width: 88vw;
-    max-height: 82vh;
+    max-width: 90vw;
+    max-height: 85vh;
     width: auto;
     height: auto;
     object-fit: contain;
@@ -509,7 +516,7 @@ h1, h2, h3 {
 
 .zhubei-lb-img.zoomed {
     cursor: zoom-out;
-    transform: scale(2.1);
+    transform: scale(2.2);
 }
 
 .zhubei-lb-arrow {
