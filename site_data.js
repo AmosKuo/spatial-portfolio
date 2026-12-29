@@ -129,6 +129,19 @@ window.GHSpatialDataDefault = {
 
     projects: [
         {
+            "id": "proj_xiaoyaoyou",
+            "updatedAt": 1798516000000,
+            "title": "建築外觀_未來里逍遙遊",
+            "subtitle": "竹北 ｜ 未來里建設",
+            "category": "architecture",
+            "categoryName": "建築外觀",
+            "coverImg": "assets/arch_xiaoyaoyou/A1_02813-HDR.jpg",
+            "link": "arch_xiaoyaoyou.html",
+            "photos": [
+                "assets/arch_xiaoyaoyou/A1_02813-HDR.jpg", "assets/arch_xiaoyaoyou/A1_02807-HDR-編輯.jpg", "assets/arch_xiaoyaoyou/A1_02816-HDR.jpg", "assets/arch_xiaoyaoyou/A1_02819-HDR.jpg"
+            ]
+        },
+        {
             "id": "proj_ruoshan",
             "updatedAt": 1798515000000,
             "title": "建築外觀_若山二",
