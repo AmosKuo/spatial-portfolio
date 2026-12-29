@@ -129,6 +129,32 @@ window.GHSpatialDataDefault = {
 
     projects: [
         {
+            "id": "proj_ruoshan",
+            "updatedAt": 1798515000000,
+            "title": "建築外觀_若山二",
+            "subtitle": "竹北 ｜ 垂直綠意與建築立面",
+            "category": "architecture",
+            "categoryName": "建築外觀",
+            "coverImg": "assets/arch_ruoshan/A1_03736-HDR.jpg",
+            "link": "arch_ruoshan.html",
+            "photos": [
+                "assets/arch_ruoshan/A1_03736-HDR.jpg", "assets/arch_ruoshan/A1_03721-HDR.jpg", "assets/arch_ruoshan/A1_03727-HDR.jpg"
+            ]
+        },
+        {
+            "id": "proj_urban15",
+            "updatedAt": 1798515000000,
+            "title": "建築外觀_Urban 15",
+            "subtitle": "竹北 ｜ 懸挑量體與現代住宅外觀",
+            "category": "architecture",
+            "categoryName": "建築外觀",
+            "coverImg": "assets/arch_urban15/A1_03691-HDR.jpg",
+            "link": "arch_urban15.html",
+            "photos": [
+                "assets/arch_urban15/A1_03691-HDR.jpg", "assets/arch_urban15/A1_03688-HDR.jpg", "assets/arch_urban15/A1_03712.jpg", "assets/arch_urban15/A1_03739-HDR.jpg"
+            ]
+        },
+        {
             "id": "proj_yuanjianzhu",
             "updatedAt": 1798512000000,
             "title": "建築外觀_原見築",
