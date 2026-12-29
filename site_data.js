@@ -129,6 +129,32 @@ window.GHSpatialDataDefault = {
 
     projects: [
         {
+            "id": "proj_yuanjianzhu",
+            "updatedAt": 1798512000000,
+            "title": "建築外觀_原見築",
+            "subtitle": "竹北 ｜ 建築外觀與光影序列",
+            "category": "architecture",
+            "categoryName": "建築外觀",
+            "coverImg": "assets/arch_yuanjianzhu/A1_03341-HDR.jpg",
+            "link": "arch_yuanjianzhu.html",
+            "photos": [
+                "assets/arch_yuanjianzhu/A1_03341-HDR.jpg", "assets/arch_yuanjianzhu/A1_02677-HDR.jpg", "assets/arch_yuanjianzhu/A1_03332-HDR.jpg", "assets/arch_yuanjianzhu/A1_03335-HDR.jpg", "assets/arch_yuanjianzhu/A1_03338-HDR.jpg", "assets/arch_yuanjianzhu/A1_03344-HDR.jpg", "assets/arch_yuanjianzhu/A1_03347-HDR.jpg", "assets/arch_yuanjianzhu/A1_03350-HDR.jpg", "assets/arch_yuanjianzhu/A1_03353-HDR.jpg", "assets/arch_yuanjianzhu/A1_03356-HDR.jpg", "assets/arch_yuanjianzhu/A1_03359-HDR.jpg", "assets/arch_yuanjianzhu/A1_03362-HDR.jpg"
+            ]
+        },
+        {
+            "id": "proj_arch_zhubei",
+            "updatedAt": 1798512000000,
+            "title": "建築外觀_竹北城市地標選集",
+            "subtitle": "竹北 ｜ 當代住宅與企業總部",
+            "category": "architecture",
+            "categoryName": "建築外觀",
+            "coverImg": "assets/arch_zhubei/A1_02644-HDR-編輯.jpg",
+            "link": "arch_zhubei.html",
+            "photos": [
+                "assets/arch_zhubei/A1_02644-HDR-編輯.jpg", "assets/arch_zhubei/A1_03488-HDR.jpg", "assets/arch_zhubei/A1_02650-HDR.jpg", "assets/arch_zhubei/A1_02656-HDR.jpg", "assets/arch_zhubei/A1_03322-HDR-編輯.jpg", "assets/arch_zhubei/A1_02674-HDR-編輯.jpg", "assets/arch_zhubei/A1_02671-HDR-編輯.jpg", "assets/arch_zhubei/A1_00973.jpg", "assets/arch_zhubei/A1_01375.jpg", "assets/arch_zhubei/A1_02764-編輯.jpg", "assets/arch_zhubei/A1_02776-編輯.jpg", "assets/arch_zhubei/A1_01314.jpg", "assets/arch_zhubei/A1_01330.jpg", "assets/arch_zhubei/A1_01261.jpg", "assets/arch_zhubei/A1_01385.jpg", "assets/arch_zhubei/A1_01259.jpg", "assets/arch_zhubei/A1_02915-HDR-編輯.jpg", "assets/arch_zhubei/A1_03365-HDR.jpg", "assets/arch_zhubei/A1_02831-HDR-編輯-編輯.jpg", "assets/arch_zhubei/A1_02834-HDR-編輯.jpg", "assets/arch_zhubei/A1_03436-HDR.jpg"
+            ]
+        },
+        {
             "id": "proj_laozhai_zhubei",
             "updatedAt": 1794409000000,
             "title": "老宅透天改建_竹北",
