@@ -639,7 +639,7 @@
     </div>
 
     <!-- Scripts -->
-    <script src="site_data.js"></script>
+    <script src="site_data.js?v=20261229"></script>
     <script>
         let currentData = null;
         let uploadedPhotosTemp = [];
@@ -751,7 +751,7 @@
                     thumbsHtml += `
                         <div class="thumb-box ${isCover ? 'is-cover' : ''}">
                             ${tag ? `<div class="thumb-tag-badge">${tag}</div>` : ''}
-                            <img src="${imgUrl}" alt="" loading="lazy" onerror="this.src='assets/cafe_social/space_09.jpg'">
+                            <img src="${imgUrl}" alt="" loading="lazy" onerror="this.onerror=null;this.style.opacity='0.2';this.alt='圖片載入失敗';">
                             <button class="thumb-set-cover-btn" data-proj-id="${p.id}" data-img-url="${safeUrl}">
                                 ${isCover ? '★ 封面' : '設為封面'}
                             </button>
@@ -781,7 +781,7 @@
                 }
 
                 card.innerHTML = `
-                    <img src="${p.coverImg}" class="project-cover-preview" alt="${p.title}" onerror="this.src='assets/cafe_social/space_09.jpg'">
+                    <img src="${p.coverImg}" class="project-cover-preview" alt="${p.title}" onerror="this.onerror=null;this.style.opacity='0.2';this.alt='圖片載入失敗';">
                     <div class="project-card-body">
                         <div>
                             <div class="project-card-title">${p.title}</div>
@@ -1155,7 +1155,7 @@
 
             container.innerHTML = photos.map((pUrl, idx) => `
                 <div style="position: relative; border-radius: 8px; overflow: hidden; border: 1px solid #ddd; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
-                    <img src="${pUrl}" style="width: 100%; aspect-ratio: 16/10; object-fit: cover; display: block;" onerror="this.src='assets/cafe_social/space_09.jpg'">
+                    <img src="${pUrl}" style="width: 100%; aspect-ratio: 16/10; object-fit: cover; display: block;" onerror="this.onerror=null;this.style.opacity='0.2';this.alt='圖片載入失敗';">
                     <div style="padding: 0.5rem; display: flex; justify-content: space-between; align-items: center; background: #fafafa; border-top: 1px solid #eee;">
                         <span style="font-size: 0.75rem; color: #666; font-weight: 500;">#${idx + 1}</span>
                         <button type="button" class="btn-secondary" style="color: #dc2626; border-color: #fca5a5; padding: 2px 8px; font-size: 0.75rem;" onclick="deleteZhubeiPhoto(${idx})">移除</button>
@@ -1267,7 +1267,7 @@
                 return `
                     <div onclick="toggleCafePhoto('${url}')" style="cursor: pointer; position: relative; border-radius: 8px; overflow: hidden; border: ${isSelected ? '3px solid #2563eb' : '1px solid #cbd5e1'}; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.04); transition: all 0.2s ease;">
                         ${isSelected ? `<div style="position: absolute; top: 6px; right: 6px; background: #2563eb; color: #fff; border-radius: 50%; width: 22px; height: 22px; display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: bold; z-index: 2;">✓</div>` : ''}
-                        <img src="${url}" style="width: 100%; aspect-ratio: 1; object-fit: cover; display: block;" onerror="this.src='assets/cafe_social/space_09.jpg'">
+                        <img src="${url}" style="width: 100%; aspect-ratio: 1; object-fit: cover; display: block;" onerror="this.onerror=null;this.style.opacity='0.2';this.alt='圖片載入失敗';">
                         <div style="padding: 0.4rem 0.6rem; background: ${isSelected ? '#eff6ff' : '#f8fafc'}; font-size: 0.75rem; color: ${isSelected ? '#1e40af' : '#64748b'}; display: flex; align-items: center; justify-content: space-between; font-weight: 500;">
                             <span>${isSelected ? '✓ 已選取' : '未選取'}</span>
                             <span style="font-size: 0.7rem; color: #888; text-overflow: ellipsis; overflow: hidden; max-width: 90px; white-space: nowrap;" title="${filename}">${filename}</span>

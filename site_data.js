@@ -156,7 +156,7 @@ window.GHSpatialDataDefault = {
         },
         {
             "id": "proj_keelung",
-            "updatedAt": 1725116400000,
+            "updatedAt": 1798509700000,
             "title": "兩房公寓溫馨宅_基隆",
             "subtitle": "軟裝設計",
             "category": "residential",
@@ -164,12 +164,12 @@ window.GHSpatialDataDefault = {
             "coverImg": "assets/keelung/基隆櫻桃家小圖-7.jpg",
             "link": "keelung.html",
             "photos": [
-                "assets/keelung/基隆櫻桃家小圖-7.jpg", "assets/keelung/基隆櫻桃家小圖-1.jpg", "assets/keelung/基隆櫻桃家小圖-2.jpg", "assets/keelung/基隆櫻桃家小圖-3.jpg", "assets/keelung/基隆櫻桃家小圖-4.jpg", "assets/keelung/基隆櫻桃家小圖-5.jpg", "assets/keelung/基隆櫻桃家小圖-6.jpg", "assets/keelung/基隆櫻桃家小圖-8.jpg", "assets/keelung/基隆櫻桃家小圖-9.jpg", "assets/keelung/基隆櫻桃家小圖-10.jpg", "assets/keelung/基隆櫻桃家小圖-11.jpg", "assets/keelung/基隆櫻桃家小圖-12.jpg", "assets/keelung/基隆櫻桃家小圖-13.jpg", "assets/keelung/基隆櫻桃家小圖-14.jpg", "assets/keelung/基隆櫻桃家小圖-15.jpg", "assets/keelung/基隆櫻桃家小圖-16.jpg", "assets/keelung/基隆櫻桃家小圖-17.jpg", "assets/keelung/基隆櫻桃家小圖-18.jpg", "assets/keelung/基隆櫻桃家小圖-19.jpg", "assets/keelung/基隆櫻桃家小圖-20.jpg", "assets/keelung/基隆櫻桃家小圖-21.jpg"
+                "assets/keelung/基隆櫻桃家小圖-1.jpg", "assets/keelung/基隆櫻桃家小圖-2.jpg", "assets/keelung/基隆櫻桃家小圖-3.jpg", "assets/keelung/基隆櫻桃家小圖-4.jpg", "assets/keelung/基隆櫻桃家小圖-5.jpg", "assets/keelung/基隆櫻桃家小圖-6.jpg", "assets/keelung/基隆櫻桃家小圖-7.jpg", "assets/keelung/基隆櫻桃家小圖-8.jpg", "assets/keelung/基隆櫻桃家小圖-9.jpg", "assets/keelung/基隆櫻桃家小圖-10.jpg", "assets/keelung/基隆櫻桃家小圖-11.jpg", "assets/keelung/基隆櫻桃家小圖-12.jpg", "assets/keelung/基隆櫻桃家小圖-13.jpg", "assets/keelung/基隆櫻桃家小圖-14.jpg", "assets/keelung/基隆櫻桃家小圖-15.jpg", "assets/keelung/基隆櫻桃家小圖-16.jpg", "assets/keelung/基隆櫻桃家小圖-17.jpg", "assets/keelung/基隆櫻桃家小圖-18.jpg", "assets/keelung/基隆櫻桃家小圖-19.jpg", "assets/keelung/基隆櫻桃家小圖-20.jpg"
             ]
         },
         {
             "id": "proj_roman_holiday",
-            "updatedAt": 1725116400000,
+            "updatedAt": 1798509700000,
             "title": "精緻小宅_羅馬假期內湖",
             "subtitle": "鼎禾設計",
             "category": "residential",
@@ -177,12 +177,12 @@ window.GHSpatialDataDefault = {
             "coverImg": "assets/roman_holiday/DSC02068-HDR.jpg",
             "link": "roman_holiday.html",
             "photos": [
-                "assets/roman_holiday/DSC02068-HDR.jpg", "assets/roman_holiday/DSC02035-HDR.jpg", "assets/roman_holiday/DSC02044-HDR.jpg", "assets/roman_holiday/DSC02050-HDR.jpg", "assets/roman_holiday/DSC02056-HDR.jpg", "assets/roman_holiday/DSC02062-HDR.jpg", "assets/roman_holiday/DSC02074-HDR.jpg", "assets/roman_holiday/DSC02080-HDR.jpg", "assets/roman_holiday/DSC02086-HDR.jpg", "assets/roman_holiday/DSC02092-HDR.jpg", "assets/roman_holiday/DSC02098-HDR.jpg", "assets/roman_holiday/DSC02104-HDR.jpg", "assets/roman_holiday/DSC02110-HDR.jpg", "assets/roman_holiday/DSC02116-HDR.jpg", "assets/roman_holiday/DSC02122-HDR.jpg"
+                "assets/roman_holiday/DSC02068-HDR.jpg", "assets/roman_holiday/DSC02077-HDR.jpg", "assets/roman_holiday/DSC02093-HDR.jpg", "assets/roman_holiday/DSC02096-HDR.jpg", "assets/roman_holiday/DSC02108-HDR.jpg", "assets/roman_holiday/DSC02111-HDR.jpg", "assets/roman_holiday/DSC02131-HDR.jpg", "assets/roman_holiday/DSC02137.jpg", "assets/roman_holiday/DSC02143.jpg", "assets/roman_holiday/DSC02153-HDR.jpg", "assets/roman_holiday/DSC02156-HDR.jpg", "assets/roman_holiday/DSC02162-HDR.jpg", "assets/roman_holiday/DSC02222-HDR.jpg", "assets/roman_holiday/DSC02225-HDR.jpg"
             ]
         },
         {
             "id": "proj_pan_pan",
-            "updatedAt": 1725116400000,
+            "updatedAt": 1798509700000,
             "title": "透天建案_盼盼湖口",
             "subtitle": "湖口 ｜ 立得建設",
             "category": "architecture",
@@ -190,12 +190,12 @@ window.GHSpatialDataDefault = {
             "coverImg": "assets/pan_pan/立得建設-盼盼-18.jpg",
             "link": "pan_pan.html",
             "photos": [
-                "assets/pan_pan/立得建設-盼盼-18.jpg", "assets/pan_pan/立得建設-盼盼-1.jpg", "assets/pan_pan/立得建設-盼盼-2.jpg", "assets/pan_pan/立得建設-盼盼-3.jpg", "assets/pan_pan/立得建設-盼盼-4.jpg", "assets/pan_pan/立得建設-盼盼-5.jpg", "assets/pan_pan/立得建設-盼盼-6.jpg", "assets/pan_pan/立得建設-盼盼-7.jpg", "assets/pan_pan/立得建設-盼盼-8.jpg", "assets/pan_pan/立得建設-盼盼-9.jpg", "assets/pan_pan/立得建設-盼盼-10.jpg", "assets/pan_pan/立得建設-盼盼-11.jpg", "assets/pan_pan/立得建設-盼盼-12.jpg", "assets/pan_pan/立得建設-盼盼-13.jpg", "assets/pan_pan/立得建設-盼盼-14.jpg", "assets/pan_pan/立得建設-盼盼-15.jpg", "assets/pan_pan/立得建設-盼盼-16.jpg", "assets/pan_pan/立得建設-盼盼-17.jpg", "assets/pan_pan/立得建設-盼盼-19.jpg", "assets/pan_pan/立得建設-盼盼-20.jpg", "assets/pan_pan/立得建設-盼盼-21.jpg"
+                "assets/pan_pan/立得建設-盼盼-1.jpg", "assets/pan_pan/立得建設-盼盼-2.jpg", "assets/pan_pan/立得建設-盼盼-3.jpg", "assets/pan_pan/立得建設-盼盼-4.jpg", "assets/pan_pan/立得建設-盼盼-5.jpg", "assets/pan_pan/立得建設-盼盼-6.jpg", "assets/pan_pan/立得建設-盼盼-7.jpg", "assets/pan_pan/立得建設-盼盼-8.jpg", "assets/pan_pan/立得建設-盼盼-9.jpg", "assets/pan_pan/立得建設-盼盼-10.jpg", "assets/pan_pan/立得建設-盼盼-11.jpg", "assets/pan_pan/立得建設-盼盼-12.jpg", "assets/pan_pan/立得建設-盼盼-13.jpg", "assets/pan_pan/立得建設-盼盼-14.jpg", "assets/pan_pan/立得建設-盼盼-15.jpg", "assets/pan_pan/立得建設-盼盼-16.jpg", "assets/pan_pan/立得建設-盼盼-17.jpg", "assets/pan_pan/立得建設-盼盼-18.jpg", "assets/pan_pan/立得建設-盼盼-19.jpg", "assets/pan_pan/立得建設-盼盼-20.jpg"
             ]
         },
         {
             "id": "proj_fifi",
-            "updatedAt": 1725116400000,
+            "updatedAt": 1798509700000,
             "title": "軟裝設計_台中",
             "subtitle": "FIFI DECO",
             "category": "residential",
@@ -203,12 +203,12 @@ window.GHSpatialDataDefault = {
             "coverImg": "assets/fifi/DSC02946.jpg",
             "link": "fifi.html",
             "photos": [
-                "assets/fifi/DSC02946.jpg", "assets/fifi/DSC02952.jpg", "assets/fifi/DSC02958.jpg", "assets/fifi/DSC02964.jpg", "assets/fifi/DSC02970.jpg", "assets/fifi/DSC02976.jpg"
+                "assets/fifi/DSC02946.jpg", "assets/fifi/DSC02951.jpg", "assets/fifi/DSC02954.jpg", "assets/fifi/DSC02962.jpg", "assets/fifi/DSC03017.jpg"
             ]
         },
         {
             "id": "proj_luoyushan",
-            "updatedAt": 1725116400000,
+            "updatedAt": 1798509700000,
             "title": "豪宅_落餘山竹北",
             "subtitle": "竹北",
             "category": "residential",
@@ -216,12 +216,12 @@ window.GHSpatialDataDefault = {
             "coverImg": "assets/luoyushan/A1_06285-編輯.jpg",
             "link": "luoyushan.html",
             "photos": [
-                "assets/luoyushan/A1_06285-編輯.jpg", "assets/luoyushan/A1_06290-編輯.jpg", "assets/luoyushan/A1_06295-編輯.jpg", "assets/luoyushan/A1_06300-編輯.jpg", "assets/luoyushan/A1_06305-編輯.jpg", "assets/luoyushan/A1_06310-編輯.jpg", "assets/luoyushan/A1_06315-編輯.jpg"
+                "assets/luoyushan/A1_06285-編輯.jpg", "assets/luoyushan/A1_06294-HDR.jpg", "assets/luoyushan/A1_06298-編輯.jpg", "assets/luoyushan/A1_06301-編輯.jpg", "assets/luoyushan/A1_06304-編輯.jpg", "assets/luoyushan/A1_06337-HDR.jpg"
             ]
         },
         {
             "id": "proj_underpass",
-            "updatedAt": 1725116400000,
+            "updatedAt": 1798509700000,
             "title": "中正東路地下道",
             "subtitle": "竹北 ｜ 公共工程紀錄",
             "category": "architecture",
@@ -229,12 +229,12 @@ window.GHSpatialDataDefault = {
             "coverImg": "assets/underpass/A1_06184.jpg",
             "link": "underpass.html",
             "photos": [
-                "assets/underpass/A1_06184.jpg", "assets/underpass/A1_06189.jpg", "assets/underpass/A1_06194.jpg", "assets/underpass/A1_06199.jpg", "assets/underpass/A1_06204.jpg", "assets/underpass/A1_06209.jpg", "assets/underpass/A1_06214.jpg", "assets/underpass/A1_06219.jpg", "assets/underpass/A1_06224.jpg", "assets/underpass/A1_06229.jpg", "assets/underpass/A1_06234.jpg", "assets/underpass/A1_06239.jpg", "assets/underpass/A1_06244.jpg"
+                "assets/underpass/A1_06169.jpg", "assets/underpass/A1_06170.jpg", "assets/underpass/A1_06172.jpg", "assets/underpass/A1_06184.jpg", "assets/underpass/A1_06190.jpg", "assets/underpass/A1_06196.jpg", "assets/underpass/A1_06202.jpg", "assets/underpass/A1_06208.jpg", "assets/underpass/A1_06226.jpg", "assets/underpass/A1_06232.jpg", "assets/underpass/A1_06244.jpg", "assets/underpass/A1_06268.jpg"
             ]
         },
         {
             "id": "proj_xinwu",
-            "updatedAt": 1725116400000,
+            "updatedAt": 1798509700000,
             "title": "現場展覽_桃園新屋",
             "subtitle": "展覽空間",
             "category": "commercial",
@@ -242,12 +242,12 @@ window.GHSpatialDataDefault = {
             "coverImg": "assets/xinwu/A1_07932.jpg",
             "link": "xinwu.html",
             "photos": [
-                "assets/xinwu/A1_07932.jpg", "assets/xinwu/A1_07937.jpg", "assets/xinwu/A1_07942.jpg", "assets/xinwu/A1_07947.jpg", "assets/xinwu/A1_07952.jpg", "assets/xinwu/A1_07957.jpg", "assets/xinwu/A1_07962.jpg", "assets/xinwu/A1_07967.jpg", "assets/xinwu/A1_07972.jpg", "assets/xinwu/A1_07977.jpg"
+                "assets/xinwu/A1_07932.jpg", "assets/xinwu/A1_07935.jpg", "assets/xinwu/A1_07941.jpg", "assets/xinwu/A1_07947.jpg", "assets/xinwu/A1_07979-編輯.jpg", "assets/xinwu/A1_07985-HDR.jpg", "assets/xinwu/A1_07989-HDR.jpg", "assets/xinwu/A1_08000-HDR.jpg", "assets/xinwu/A1_08019-HDR.jpg"
             ]
         },
         {
             "id": "proj_kualalumpur",
-            "updatedAt": 1725116400000,
+            "updatedAt": 1798509700000,
             "title": "建築巡禮_吉隆坡",
             "subtitle": "馬來西亞",
             "category": "architecture",
@@ -255,7 +255,7 @@ window.GHSpatialDataDefault = {
             "coverImg": "assets/kualalumpur/DSC06629.jpg",
             "link": "kualalumpur.html",
             "photos": [
-                "assets/kualalumpur/DSC06629.jpg", "assets/kualalumpur/DSC06634.jpg", "assets/kualalumpur/DSC06639.jpg", "assets/kualalumpur/DSC06644.jpg", "assets/kualalumpur/DSC06649.jpg", "assets/kualalumpur/DSC06654.jpg", "assets/kualalumpur/DSC06659.jpg", "assets/kualalumpur/DSC06664.jpg", "assets/kualalumpur/DSC06669.jpg", "assets/kualalumpur/DSC06674.jpg", "assets/kualalumpur/DSC06679.jpg", "assets/kualalumpur/DSC06684.jpg", "assets/kualalumpur/DSC06689.jpg", "assets/kualalumpur/DSC06694.jpg", "assets/kualalumpur/DSC06699.jpg", "assets/kualalumpur/DSC06704.jpg", "assets/kualalumpur/DSC06709.jpg"
+                "assets/kualalumpur/DSC00261.jpg", "assets/kualalumpur/DSC00263.jpg", "assets/kualalumpur/DSC00283.jpg", "assets/kualalumpur/DSC00320-HDR.jpg", "assets/kualalumpur/DSC06629.jpg", "assets/kualalumpur/DSC06735.jpg", "assets/kualalumpur/DSC07180.jpg", "assets/kualalumpur/DSC08288.jpg", "assets/kualalumpur/DSC08314.jpg", "assets/kualalumpur/DSC08372.jpg", "assets/kualalumpur/DSC08387.jpg", "assets/kualalumpur/DSC09790.jpg", "assets/kualalumpur/DSC09825.jpg", "assets/kualalumpur/DSC09845.jpg", "assets/kualalumpur/DSC09858.jpg", "assets/kualalumpur/DSC09859.jpg"
             ]
         }
     ],
